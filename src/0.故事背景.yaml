@@ -32,10 +32,10 @@ $schema: Slideshow
       - 文本:
           内容:
               
-               恭喜你完成带教技巧技能的关卡，具备了成为金牌店长的带教准备，接下来继续闯关~
+               恭喜你完成带教技能的关卡，具备了成为金牌店长的带教准备，接下来继续闯关~
 
                
-               **金牌店长到底时如何带教的？具体要怎么做？**🧐
+               **金牌店长到底时如何带教的？具体要怎么做？有哪些操作步骤？**🧐
   
                
                金牌店长有很多带教技巧正在公开传授，快来挑战吧！
@@ -50,7 +50,7 @@ $schema: Slideshow
           字宽: 4 # 范围1~7
           对齐: 居左 # 居左 居中 居右
       - 图片:
-         路径: https://static.cleword.cn/uploads/162cc699/1vDZH-x-rDuphELEU7J4B.webp.png
+         路径: https://static.cleword.cn/uploads/3ad89a35/Km08boBv7zd11B_Rq-lC9.webp.png
          尺寸: 4 # 范围1~7
          对齐: 居中
           
