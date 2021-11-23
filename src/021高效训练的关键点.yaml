@@ -19,7 +19,7 @@ $schema: Slideshow
       - 布局:
             可视宽度: 小
       - 文本:
-          内容: 021高效训练的关键点
+          内容: 高效训练的关键点
           尺寸: 7 # 范围1~7
           字宽: 7 # 范围1~7
           对齐: 居中 # 居左 居中 居右
@@ -50,7 +50,7 @@ $schema: Slideshow
         
       - 换行:  
       - 图片:
-          路径: https://static.cleword.cn/uploads/162cc699/UDFw5tGBCx7N3YDu098u5.webp.png
+          路径: https://static.cleword.cn/uploads/3ad89a35/uZvlmCcwp_d6ilJP5yhra.webp.png
           尺寸: 4 # 范围1~7
           对齐: 居中        
       

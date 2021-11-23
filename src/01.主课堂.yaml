@@ -384,7 +384,7 @@ $schema: Dialog
         说:
           - 天使的我已经帮大家准备好啦👇
     - 图片:
-        地址: https://static.cleword.cn/uploads/3ad89a35/S_oWmgZPmI2SiY8FVtDuy.webp.jpg
+        地址: https://static.cleword.cn/uploads/3ad89a35/E3AvlX-H1h5cVuVlz9ZPa.webp.png
        
     - 发言:
         谁: 大乾
@@ -513,7 +513,13 @@ $schema: Dialog
           - 期待~
     
     - 调用: 06结束页   
-    
+    - 发言:
+        谁: 小淘
+        说: 
+          - |
+            ###小淘温馨提示
+            点击左侧目录可以直接跳转到对应知识点复习；
+            点击右侧按钮可重新开始学习。
     - 撒花: 
     - 撒花: 
     - 完课: 
