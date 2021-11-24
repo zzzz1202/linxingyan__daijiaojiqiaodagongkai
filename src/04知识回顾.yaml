@@ -127,32 +127,3 @@ $schema: Slideshow
     
     
     
-    - 故事:
-      - 布局:
-            可视宽度: 小
-      - 图片:
-          路径: https://static.cleword.cn/uploads/162cc699/RmX-MMP46gCvH_JyyH4PJ.webp.png
-          对齐: 居中
-          尺寸: 7
-    - 故事:
-      - 布局:
-            可视宽度: 小
-      - 图片:
-          路径: https://static.cleword.cn/uploads/162cc699/lG8bbFrR5wscEQvgq5odm.webp.png
-          对齐: 居中
-          尺寸: 7
-    
-    - 故事:
-      - 布局:
-            可视宽度: 小
-      - 图片:
-          路径: https://static.cleword.cn/uploads/3ad89a35/NGHDTujnLa7_vgfNjaP9Q.webp.jpg
-          对齐: 居中
-          尺寸: 7  
-    - 故事:
-      - 布局:
-            可视宽度: 小
-      - 图片:
-          路径: https://static.cleword.cn/uploads/3ad89a35/NGj1F3dhrMpwzXIGd7eGH.webp.jpg
-          对齐: 居中
-          尺寸: 7  
