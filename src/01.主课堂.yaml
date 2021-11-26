@@ -136,7 +136,8 @@ $schema: Dialog
         说: 
           - 哈哈哈哈~ 刚好要提醒大乾 **“尊重Esteem”**是在训练的时候训练人的心态要摆正。
           - 能对小伙伴训练，既是他的荣幸，也是你的荣幸，一定要互相尊重，用良好的肢体语言和语调进行带教。
-          - 高效训练最后一个关键点**“有效沟通Effective communication”**，人都是感性动物，大多数都喜欢被夸奖对吧。在带教的过程中，要记住好员工是表扬出来的。
+          - 高效训练最后一个关键点**“有效沟通Effective communication”**，人都是感性动物，大多数都喜欢被夸奖。
+          - 在带教的过程中，要记住好员工是表扬出来的。
     - 发言:
         谁: 大乾
         说: 
@@ -148,11 +149,17 @@ $schema: Dialog
           - 可以呀，我将关键点总结了为：**6E**
            - |
             - 高效训练的关键点：6E
+
             - Explanation 讲解 
+
             - Experience 经验 
+
             - Expression 发表意见 
+
             - Exercise 练习 
+
             - Esteem 尊重
+            
             - Effective communication 有效沟通 
 
     - 发言:
