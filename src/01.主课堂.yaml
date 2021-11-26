@@ -159,7 +159,7 @@ $schema: Dialog
             - Exercise 练习 
 
             - Esteem 尊重
-            
+
             - Effective communication 有效沟通 
 
     - 发言:
@@ -239,7 +239,7 @@ $schema: Dialog
     - 发言:
         谁: 大乾
         说: 
-          - 我怎么记录员工训练的过程呢🤷‍♂️
+          - 我怎么记录员工训练的过程呢？🤷‍♂️
 
     - 发言:
         谁: 李泉老师
