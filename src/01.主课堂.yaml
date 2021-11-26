@@ -390,7 +390,7 @@ $schema: Dialog
     - 发言:
         谁: 李泉老师
         说:
-          - 天使的我已经帮大家准备好啦👇
+          - 天使的我已经帮大家准备好啦。👇
     - 图片:
         地址: https://static.cleword.cn/uploads/3ad89a35/1sIMddMhFZ699g7d961iq.webp.jpg
        
