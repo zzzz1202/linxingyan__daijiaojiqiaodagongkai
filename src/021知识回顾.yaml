@@ -36,19 +36,32 @@ $schema: Slideshow
           内容: 
             
                        
-           高效的员工培训不仅可以传递企业文化以及核心理念，还可以塑造员工的行为。
-
+           
 
            训练不只是重复的练习，训练人要知道训练的方式和方法，和员工配合融洽，才能够有高质量和高效率的训练。
+            
+
+            **高效训练的关键点有6E：**
+
+            - Explanation 讲解 
+
+            - Experience 经验 
+
+            - Expression 发表意见 
+
+            - Exercise 练习 
+
+            - Esteem 尊重
+
+            - Effective communication 有效沟通 
+
 
             
           对齐: 居左
           尺寸: 5 # 范围1~7
           字宽: 4 # 范围1~7 
    
-      - 换行:
-        
-      - 换行:  
+      
       - 图片:
           路径: https://static.cleword.cn/uploads/3ad89a35/uZvlmCcwp_d6ilJP5yhra.webp.png
           尺寸: 4 # 范围1~7
