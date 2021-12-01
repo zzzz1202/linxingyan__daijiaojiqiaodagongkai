@@ -146,21 +146,22 @@ $schema: Dialog
     - 发言:
         谁: 李泉老师
         说: 
-          - 可以呀，我将关键点总结了为：**6E**
-           
+          - 可以呀，我将关键点总结了为：
+          
           - |
-            
-            - Explanation 讲解 
+              ## **6E**
+ 
+              - Explanation 讲解 
 
-            - Experience 经验 
+              - Experience 经验 
 
-            - Expression 发表意见 
+              - Expression 发表意见 
 
-            - Exercise 练习 
+              - Exercise 练习 
 
-            - Esteem 尊重
+              - Esteem 尊重
 
-            - Effective communication 有效沟通 
+               - Effective communication 有效沟通 
 
     - 发言:
         谁: 林丽
